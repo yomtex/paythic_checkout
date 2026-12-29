@@ -1,0 +1,12 @@
+name: paythic_checkout
+description: Paythic hosted-checkout widget for Flutter — opens the Paythic checkout page and returns the result.
+version: 0.1.0
+repository: https://github.com/yomtex/paythic_checkout
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: '>=3.10.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.0
+  webview_flutter: ^4.7.0
