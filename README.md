@@ -16,8 +16,7 @@ of truth; the SDK result is a UX convenience so your app can react immediately.
 ```yaml
 # pubspec.yaml
 dependencies:
-  paythic_checkout:
-    path: ../paythic_checkout   # or your hosted/git ref
+  paythic_checkout: ^0.1.1
 ```
 ```dart
 import 'package:paythic_checkout/paythic_checkout.dart';
